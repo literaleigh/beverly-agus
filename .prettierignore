@@ -1,0 +1,7 @@
+package-lock.json
+pnpm-lock.yaml
+yarn.lock
+
+src/components/ui
+src/routeTree.gen.ts
+src/db/schema/auth.ts

@@ -1,0 +1,30 @@
+{
+  "projectName": "bevy-claude",
+  "mode": "file-router",
+  "typescript": true,
+  "packageManager": "bun",
+  "includeExamples": true,
+  "tailwind": true,
+  "addOnOptions": {
+    "drizzle": {
+      "database": "postgresql"
+    }
+  },
+  "envVarValues": {},
+  "git": true,
+  "routerOnly": false,
+  "version": 1,
+  "framework": "react",
+  "chosenAddOns": [
+    "eslint",
+    "compiler",
+    "db",
+    "drizzle",
+    "form",
+    "shadcn",
+    "store",
+    "tanstack-query",
+    "table",
+    "better-auth"
+  ]
+}
